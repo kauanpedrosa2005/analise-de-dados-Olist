@@ -31,15 +31,8 @@ Além disso, o projeto teve como objetivo responder perguntas de negócio, trans
 
 ---
 
-## Perguntas de Negócio
 
-- Como o faturamento evoluiu ao longo do período analisado?
-- Quais estados concentram o maior faturamento?
-- Quais categorias de produtos possuem o maior volume de vendas?
-- Qual é o tempo médio de entrega dos pedidos?
-- Qual é a proporção de pedidos entregues no prazo e atrasados?
 
----
 
 ## Dashboard
 
